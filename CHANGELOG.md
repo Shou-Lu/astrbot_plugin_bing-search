@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.2] - 2026-12-08
+
+### Changed
+
+- **仓库名同步**：仓库地址更新为 <https://github.com/shou-lu/astrbot_plugin_bing-search>
+- 插件英文名 `astrbot_plugin_bing_search` 保持不变
+- 同步更新 `README.md` 与 `metadata.yaml`
+
 ## [1.0.1] - 2026-11-27
 
 ### Changed
